@@ -1,6 +1,0 @@
-module qml_cpp_demo
-typeinfo appqml_cpp_demo.qmltypes
-prefer :/qt/qml/qml_cpp_demo/
-Main 254.0 Main.qml
-depends QtQuick
-
